@@ -574,6 +574,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Context-aware data sets from five domains](https://github.com/irecsys/CARSKit/tree/master/context-aware_data_sets)
 * [Delve Datasets for classification and regression](http://www.cs.toronto.edu/~delve/data/datasets.html)
 * [Discogs Monthly Data](http://data.discogs.com/)
+* [Free LLM API Hub](https://freellmapihub.com/api/) - Open dataset (MIT) of 96 free-tier and trial-credit LLM and AI model API providers, one record each, every entry dated and linked to the provider's docs. JSON API and CSV without sign-up, plus an MCP server.
 * [Free Music Archive](https://github.com/mdeff/fma)
 * [IMDb Database](http://www.imdb.com/interfaces)
 * [Keel Repository for classification, regression and time series](http://sci2s.ugr.es/keel/datasets.php)
