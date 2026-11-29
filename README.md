@@ -274,6 +274,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Yahoo Finance](http://finance.yahoo.com/)
 * [Prime Rate, SOFR and Fed Funds Rate Today - MCP server for New York Fed reference rates](https://github.com/theluckystrike/prime-rate-sofr-fed-funds-rate-today-mcp) - Fed funds target range and effective rate, prime rate, SOFR and its 30, 90 and 180 day averages, rate history and FOMC rate changes, read at call time from the New York Fed Markets Data API. No API key; MIT.
 * [US Congress Trading Data](https://github.com/johnisanerd/Apify-Congressional-Trading-Data-Scraper) - US House and Senate STOCK Act periodic transaction reports as JSON, with member, ticker, amount range, and transaction and filing dates; filter by member first or last name, date range, stock symbol and max results. Runs as an Apify Actor (MIT source); needs an Apify account and is billed per result.
+* [Earnings Call Transcript API](https://github.com/johnisanerd/Apify-Earnings-Call-Transcript-API) - US earnings call transcripts as JSON with speaker turns tagged by name and role and analyst questions paired with management answers, plus SEC 8-K filings parsed from EDGAR by item code with press release text, guidance sentences and sentiment scores; query by ticker, item code and date range, or full-text search 8-Ks across all US filers. Runs as an Apify Actor (MIT source); needs an Apify account and is billed per record.
 
 ### GIS
 * [ArcGIS Open Data portal](http://opendata.arcgis.com/)
