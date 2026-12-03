@@ -162,6 +162,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 
 ### Economics
 * [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website. Anyone can download the sheet as CSV, JSON or a zip, with no sign-up. API: https://api.datacircle.dev/v1
+* [AI Training Pay](https://www.aitrainingpay.com/open-data) - Open AI training roles (RLHF, model evaluation, data annotation, expert data, language and voice work) read daily from 16 platforms' public job boards, with each role's stated pay normalized to hourly, "up to" ceilings flagged and kept out of medians, a daily median series and a monthly panel. CSV and JSON, CC BY 4.0, keyless REST API, no sign-up.
 * [American Economic Association (AEA)](https://www.aeaweb.org/resources/data)
 * [Company Registry Atlas - 761 official company, tax, customs and permit registries from 173 countries, with a machine-checked note on how each one can be read](https://github.com/aunikolskii-bit/company-registry-atlas)
 * [CRHK Guru](https://crhk.guru/data) - Independent Hong Kong company-register platform: search ~3.9M companies in English and Chinese, a permanent page per company, a map of companies by building since 1866, and free downloadable datasets. Not an official registry service.
