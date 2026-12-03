@@ -78,6 +78,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [WU Historical Weather Worldwide](https://www.wunderground.com/history/index.html)
 * [WorldClim - Global Climate Data](http://www.worldclim.org)
 * [US County AirData 5-Year Emission Trends - facility-reported air emission change for 994 US counties (EPA AirData 2020-2024, CC BY 4.0)](https://doi.org/10.5281/zenodo.20382474)
+* [SOMA AI Emission Factors (SAEF) v3.2.0](https://doi.org/10.5281/zenodo.24460344) - Estimated carbon and water emission factors for AI inference by model size class and region: 210 countries and economies, 27 US eGRID subregions and 143 AWS, Azure and Google Cloud regions, with per-row sources and uncertainty terms. CSV, CC BY 4.0, method published in Sustainable Production and Consumption 70 (2026) 320-347. Estimates, not measurements; later releases are non-commercial.
 
 ### Complex networks
 * [AMiner Citation Network Dataset](http://aminer.org/citation)
