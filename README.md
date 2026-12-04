@@ -255,6 +255,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [SMARD - Live data from the German electricity market data platform](https://gcmb.io/stefan/smard)
 * [Canadian Home Energy Rebate Programs (RebateHub.ca) - federal, provincial, utility and municipal programs with status, deadlines and official sources, CSV and JSON, CC BY 4.0](https://rebatehub.ca/data)
 * [DC Hub US Grid Infrastructure Extracts - free CSV extracts of US substations, 69 kV+ transmission lines and natural-gas pipelines (HIFLD Open baseline plus OpenStreetMap), ODbL 1.0, no key or signup](https://dchub.cloud/api/v1/odbl/manifest.json)
+* [US Gas Station Fuel Prices](https://github.com/johnisanerd/Apify-Fuel-Prices-Scraper) - Live crowd-reported fuel prices for any US ZIP code, city or GPS point (some Canadian coverage) as JSON, one record per station with name, address, distance, cash and credit prices with posting times, and ratings, for regular, midgrade, premium, diesel, E85 and unleaded 88. Runs as an Apify Actor; needs an Apify account and is billed per result.
 
 ### Finance
 * [Blockmodo Coin Registry - A registry of JSON formatted information files](https://github.com/Blockmodo/coin_registry)
