@@ -607,6 +607,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Youtube 8m](https://research.google.com/youtube8m/download.html)
 * [eBay Online Auctions (2012)](http://www.modelingonlineauctions.com/datasets)
 * [Datasets opened by Lithium Technologies | Klout](https://github.com/klout/opendata)
+* [ByteCosts AI Pricing Index](https://bytecosts.com/data/) - LLM API list prices for 8,600+ models from 326 providers, normalized to USD per 1M tokens, each row with its vendor source URL, verification date and confidence grade; JSON and CSV download, no login.
 
 ### Museums
 * [Canada Science and Technology Museums Corporation's Open Data](http://techno-science.ca/en/data.php)
