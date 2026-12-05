@@ -533,6 +533,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Stanford Internet Research Data Repository](https://scans.io/) The Stanford Internet Research Data Repository is a public archive of research datasets that describe the hosts, services, and websites on the Internet.
 * [StackScan TLD and Country Website Lists](https://www.stackscan.com/websites) Registered domain and active website counts for 430 TLDs, plus the most popular websites, technologies and companies for 186 countries, from a crawl of 399M+ websites.
 * [Domain Renewal Prices](https://namesale.store/renewal-prices) First-year vs yearly renewal list prices for 530 top-level domains from one registrar's public pricing API, as a searchable table and a CSV download (CC BY 4.0).
+* [India VPS & Dedicated Server Price Index](https://bigdomainhost.in/india-vps-server-price-index.html) Monthly snapshot of VPS, VDS and dedicated server prices from 13 providers with Indian data centre locations: first-term vs renewal price, rupees per month, GST basis and the source page for every row. CSV download, CC BY 4.0; the publisher's own rows are flagged.
 
 ### Image processing
 * [10k US Adult Faces Database](http://wilmabainbridge.com/facememorability2.html)
