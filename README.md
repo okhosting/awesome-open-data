@@ -120,6 +120,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [UCSD Network Telescope, IPv4 /8 net](http://www.caida.org/projects/network_telescope/)
 * [Open-source datasets behind the graphics, interactives, and analyses at Google Trends](https://github.com/GoogleTrends/data)
 * [Awesome Datasets About Datacenter](https://github.com/bean-zhang/awesome-datasets-about-datacenter)
+* [Matter Certified Products](https://github.com/DPWonder/matter-certified-products) - The 4,044 Matter certified smart home product models listed on MatterCatalog (data as of 2026-12-05), one row each with brand, model, category, CSA certificate ID, certification date and network (Thread, Wi-Fi, Ethernet), matched from the Connectivity Standards Alliance's public ledger. CSV and JSON, CC BY 4.0, no login.
 
 ### Data challenges
 * [Bruteforce Database](https://github.com/duyetdev/bruteforce-database)
