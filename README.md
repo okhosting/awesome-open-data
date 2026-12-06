@@ -56,6 +56,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Universal Protein Resource (UnitProt) - The Universal Protein Resource](http://www.uniprot.org/downloads)
 * [Rfam - The Rfam database is a collection of RNA families](https://docs.rfam.org/en/latest/database.html)
 * [Plant databases](https://biology.stackexchange.com/questions/10162/are-there-any-open-plant-databases-database-library-collection-containing-spe)
+* [Animal Taxonomy 365](https://github.com/soler-yang/animal-taxonomy-365) - Curated 365-species Linnaean taxonomy and ecological trait dataset powering [Guess the Animal Game](https://guesstheanimalgame.com/).
 
 ### Climate and Weather
 * [Actuaries Climate Index](http://actuariesclimateindex.org/data/)
