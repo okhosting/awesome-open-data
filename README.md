@@ -185,6 +185,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Internet Product Code Database](http://www.upcdatabase.com/)
 * [Joint External Debt Data Hub](http://www.jedh.org/)
 * [Jon Haveman International Trade Data Links](http://www.macalester.edu/research/economics/PAGE/HAVEMAN/Trade.Resources/TradeData.html)
+* [Kausate](https://kausate.com/) - Real-time company data API connected to official company registers worldwide: company search, officers, shareholders and UBOs, filed financials and original documents.
 * [Long-Term Productivity Database - The Long-Term Productivity database was](http://longtermproductivity.com/download.html)
 * [OpenCorporates Database of Companies in the World](https://opencorporates.com/)
 * [OpenMercantil](https://openmercantil.es/descargas) - Independent Spanish mercantile public-data platform with company search, BORME event timelines, downloadable datasets and API documentation. Not an official registry service.
