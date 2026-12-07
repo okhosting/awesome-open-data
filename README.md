@@ -244,6 +244,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [DEL - Domestic Electrical Load study datsets for South Africa (1994 - 2014)](https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/DELS)
 * [ECO - The ECO data set is a comprehensive data set for non-intrusive load](http://www.vs.inf.ethz.ch/res/show.html?what=eco-data)
 * [EIA](http://www.eia.gov/electricity/data/eia923/)
+* [EU C&I BESS Grid Reference](https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference) - Open MIT JSON and Markdown dataset covering European commercial battery storage grid connection codes (VDE-AR-N 4110, ENTSO-E, EU 2016/631), 50 kWh–5 MWh sizing limits, and telemetry schemas; no key required.
 * [Global Power Plant Database - The Global Power Plant Database is a](http://datasets.wri.org/dataset/globalpowerplantdatabase)
 * [HES - Household Electricity Study, UK](http://randd.defra.gov.uk/Default.aspx?Menu=Menu&Module=More&Location=None&ProjectID=17359&FromSearch=Y&Publisher=1&SearchText=EV0702&SortString=ProjectCode&SortOrder=Asc&Paging=10#Description)
 * [HFED](http://hfed.github.io/)
