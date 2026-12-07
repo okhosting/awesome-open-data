@@ -657,6 +657,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Open Multilingual Wordnet](http://compling.hss.ntu.edu.sg/omw/)
 * [POS/NER/Chunk annotated data](https://github.com/aritter/twitter_nlp/tree/master/data/annotated)
 * [Personae Corpus](http://www.clips.uantwerpen.be/datasets/personae-corpus)
+* [PlainTextWikipedia - Plain-text Wikipedia corpora in 200+ languages (Parquet, CC BY-SA)](https://huggingface.co/collections/ffatty/plaintextwikipedia-multilingual-wikipedia-corpora-6b15405a35f8a6a66b46e51f)
 * [SMS Spam Collection in English](http://www.dt.fee.unicamp.br/~tiago/smsspamcollection/)
 * [SaudiNewsNet Collection of Saudi Newspaper Articles (Arabic, 30K articles)](https://github.com/ParallelMazen/SaudiNewsNet)
 * [SlashYear Sourced Historical Events - dated events quoted verbatim from cited Wikipedia revisions, NDJSON dump and JSON API, CC BY-SA 4.0](https://slashyear.com/data)
