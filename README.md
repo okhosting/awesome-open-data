@@ -910,6 +910,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - 379 real-world AI agent security events from 2025-01 on (incidents, vulnerabilities, research, threat reports, policy), each source-linked, graded for source quality and labelled for confirmed harm. JSON + CSV exports, JSON-Schema validated, CC BY 4.0.
 * [The Deploy Log](https://deployedbyai.com/log/) - 1,000+ AI deployments (models, APIs, tools, robotics) from 2025-09 on, each linked to the publisher's own page. JSON + CSV exports, CC BY 4.0.
 * [AI Tools Graveyard](https://github.com/Daniyal-Khatri/ai-tools-graveyard) - A hand-verified list of 55 dead AI tools with death dates, causes, sources and an open dataset ($4.24B in funding buried).
+* [PlainError Error Codes Dataset](https://github.com/bayardo-ship-it/error-codes) - 58 published error guides from PlainError: Windows blue-screen stop codes (with hex), Windows Update codes, Windows Event Viewer IDs (with source and log), other Windows/PC, PC game and coding errors, each with a plain-English meaning, likely causes and a link to the full guide. CSV + JSON, CC BY 4.0.
 
 ### Sports
 * [American Ninja Warrior Obstacles - Contains every obstacle in the history](https://data.world/ninja/anw-obstacle-history)
