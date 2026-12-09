@@ -540,6 +540,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [StackScan TLD and Country Website Lists](https://www.stackscan.com/websites) Registered domain and active website counts for 430 TLDs, plus the most popular websites, technologies and companies for 186 countries, from a crawl of 399M+ websites.
 * [Domain Renewal Prices](https://namesale.store/renewal-prices) First-year vs yearly renewal list prices for 530 top-level domains from one registrar's public pricing API, as a searchable table and a CSV download (CC BY 4.0).
 * [India VPS & Dedicated Server Price Index](https://bigdomainhost.in/india-vps-server-price-index.html) Monthly snapshot of VPS, VDS and dedicated server prices from 13 providers with Indian data centre locations: first-term vs renewal price, rupees per month, GST basis and the source page for every row. CSV download, CC BY 4.0; the publisher's own rows are flagged.
+* [Developer Service Status-Page Incidents, November 2026](https://www.12hpy.com/blog/outages-november-2026) The 118 incidents that 23 developer services (GitHub, Claude, GoDaddy, Supabase, Sentry and others) published on their own Statuspage status pages in November 2026, one row each with service, impact level, start time (UTC), duration, the vendor's title and a link to the incident. CSV download, free to reuse with a link; collected by 12happy, an uptime monitoring service.
 
 ### Image processing
 * [10k US Adult Faces Database](http://wilmabainbridge.com/facememorability2.html)
