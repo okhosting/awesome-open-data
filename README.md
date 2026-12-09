@@ -916,6 +916,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [The Deploy Log](https://deployedbyai.com/log/) - 1,000+ AI deployments (models, APIs, tools, robotics) from 2025-09 on, each linked to the publisher's own page. JSON + CSV exports, CC BY 4.0.
 * [AI Tools Graveyard](https://github.com/Daniyal-Khatri/ai-tools-graveyard) - A hand-verified list of 55 dead AI tools with death dates, causes, sources and an open dataset ($4.24B in funding buried).
 * [PlainError Error Codes Dataset](https://github.com/bayardo-ship-it/error-codes) - 58 published error guides from PlainError: Windows blue-screen stop codes (with hex), Windows Update codes, Windows Event Viewer IDs (with source and log), other Windows/PC, PC game and coding errors, each with a plain-English meaning, likely causes and a link to the full guide. CSV + JSON, CC BY 4.0.
+* [Coding agent CLI downloads and releases on npm, monthly](https://caprock.dev/agent-cli-downloads/?ref=ds-list) - Monthly npm downloads and published versions of seven coding agents' command-line packages from 2025-02 on, one row per package and month, each with the public npm query it was read from. CSV.
 
 ### Sports
 * [American Ninja Warrior Obstacles - Contains every obstacle in the history](https://data.world/ninja/anw-obstacle-history)
