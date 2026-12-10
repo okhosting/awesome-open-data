@@ -269,6 +269,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [US Gas Station Fuel Prices](https://github.com/johnisanerd/Apify-Fuel-Prices-Scraper) - Live crowd-reported fuel prices for any US ZIP code, city or GPS point (some Canadian coverage) as JSON, one record per station with name, address, distance, cash and credit prices with posting times, and ratings, for regular, midgrade, premium, diesel, E85 and unleaded 88. Runs as an Apify Actor; needs an Apify account and is billed per result.
 
 ### Finance
+* [Agents Unite](https://github.com/rahiakil/agents-unite) - Daily news and sentiment reports on about 1,500 US stocks (624,895 reports as of 2026-12-09, live data from 2022-03-07), one JSONL file per ticker and year in a public git history, with monthly CSV and Parquet releases and a dataset card. MIT. Scores are mostly word-list based; the public scorecard shows 50.7% 1-day directional accuracy against a 50.88% always-bullish baseline, so it is a research record, not a trading signal.
 * [Blockmodo Coin Registry - A registry of JSON formatted information files](https://github.com/Blockmodo/coin_registry)
 * [Broker Symbol Finder](https://trepeat.com/symbol-finder) - Table of the names forex and CFD brokers give the same instrument (e.g. XAUUSD, GOLD, XAUUSDm); 24 instruments, 106 names, CC BY 4.0, CSV and JSON download.
 * [CBOE Futures Exchange](http://cfe.cboe.com/market-data/)
