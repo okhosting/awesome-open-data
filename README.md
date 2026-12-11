@@ -300,6 +300,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Flock Locations](https://flocklocations.com/) - a public map of Flock Safety and ALPR camera locations.
 * [IEEE Geoscience and Remote Sensing Society DASE Website](http://dase.grss-ieee.org)
 * [Geo Maps - High Quality GeoJSON maps programmatically generated](https://github.com/simonepri/geo-maps)
+* [Real-World Scale 247 & 84 Equal-Area Country Polygons](https://github.com/soler-yang/real-world-scale-247) - CC0 dataset of 269 scientifically measured real-world scale models and 84 equal-area country projections powering [Play Size Comparison](https://playsizecomparison.com/).
 * [Geo Spatial Data from ASU](http://geodacenter.asu.edu/datalist/)
 * [Geo Wiki Project - Citizen-driven Environmental Monitoring](http://geo-wiki.org/)
 * [GeoFabrik - OSM data extracted to a variety of formats and areas](http://download.geofabrik.de/)
