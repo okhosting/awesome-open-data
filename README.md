@@ -987,6 +987,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Border Wait Times - MCP server for live CBP land border wait times](https://github.com/theluckystrike/border-wait-times-canada-mexico-mcp) - Current waits for cars, SENTRI, NEXUS, Ready Lane, pedestrians and trucks at every US-Mexico and US-Canada land port of entry, read at call time from the CBP Border Wait Times feed. No API key; MIT.
 * [Fuel Economy and Gas Mileage - MCP server for EPA MPG data](https://github.com/theluckystrike/fuel-economy-gas-mileage-mpg-mcp) - EPA city, highway and combined MPG, MPGe, EV range and annual fuel cost by year, make and model, read at call time from the DOE/EPA fueleconomy.gov web services. No API key; MIT.
 * [Rookiefeed New Trucking Authority Stats](https://rookiefeed.com/new-trucking-authority-stats) - CC BY 4.0 counts of US trucking companies newly granted FMCSA operating authority, by state and day, derived from public FMCSA records.
+* [SportsDataHQ sports ratings - daily Elo and model ratings as CSV for NBA, WNBA, college basketball, MLB, 17 soccer leagues, ATP and WTA, UFC, cricket and golf, with dated history since collection began; CC BY 4.0](https://github.com/sports-data-hq/sports-ratings)
 
 ### eSports
 * [OpenDota data dump](https://blog.opendota.com/2017/03/24/datadump2/)
