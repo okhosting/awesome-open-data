@@ -252,6 +252,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Global Power Plant Database - The Global Power Plant Database is a](http://datasets.wri.org/dataset/globalpowerplantdatabase)
 * [HES - Household Electricity Study, UK](http://randd.defra.gov.uk/Default.aspx?Menu=Menu&Module=More&Location=None&ProjectID=17359&FromSearch=Y&Publisher=1&SearchText=EV0702&SortString=ProjectCode&SortOrder=Asc&Paging=10#Description)
 * [HFED](http://hfed.github.io/)
+* [Laadindex NL](https://laadindex.clardale.com/open-data) - Daily share of public charge points in the Netherlands that are in a fault state, per operator (and the latest day per place), derived from the open NDW status feed; CSV and JSON, CC0. Faults only count where the feed reports a status; unknown, removed and planned points are shown apart.
 * [PEM1 - Proton Exchange Membrane (PEM) Fuel Cell Dataset](https://github.com/ECSIM/pem-dataset1)
 * [PLAID - The Plug Load Appliance Identification Dataset](http://plaidplug.com/)
 * [The Public Utility Data Liberation Project (PUDL)](https://github.com/catalyst-cooperative/pudl)
