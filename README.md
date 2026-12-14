@@ -706,6 +706,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 
 ### Physics
 * [AgentFEM Controlled Transient Heat](https://huggingface.co/datasets/HaomingLuo/AgentFEM-Controlled-Transient-Heat) - 192 synthetic finite-element heat-conduction trajectories in 64 matched scenarios, with temperature fields, source controls, virtual sensors and scenario-grouped splits. HDF5 data, runnable comparison example, CC BY 4.0.
+* [Cazimi Retrograde Ephemeris](https://github.com/cazimi-live/retrograde-ephemeris) - Minute-precision (UTC) retrograde stations, shadow boundaries and Sun conjunctions for Mercury through Pluto 2024-2030 and every Mercury retrograde 1900-2050, computed from NASA JPL DE421 with Skyfield. JSON, generator script included, CC BY 4.0, DOI 10.5281/zenodo.24011806.
 * [CERN Open Data Portal](http://opendata.cern.ch/)
 * [Crystallography Open Database](http://www.crystallography.net/)
 * [IceCube - South Pole Neutrino Observatory](http://icecube.wisc.edu/science/data)
