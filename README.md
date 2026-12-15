@@ -442,6 +442,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [San Jose, California, US](http://data.sanjoseca.gov/)
 * [San Mateo County, California, US](https://data.smcgov.org/)
 * [Saskatchewan, Province of Canada](http://opendatask.ca/data/)
+* [Saudi Arabia AI Statistics 2026](https://github.com/saudiwe/saudi-arabia-ai-statistics-2026) - official Saudi AI-economy indicators (registrations, adoption, talent) from Ministry of Commerce, SDAIA and GASTAT; CSV/JSON, CC BY 4.0, DOI 10.5281/zenodo.25190857.
 * [Seattle](https://data.seattle.gov/)
 * [Singapore Government Data](https://data.gov.sg/)
 * [Taiwan.md](https://taiwan.md) - Open-source knowledge base about Taiwan with 400+ structured articles, bilingual (zh/en), API, and knowledge graph. CC BY-SA 4.0. ([GitHub](https://github.com/frank890417/taiwan-md))
