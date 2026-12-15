@@ -890,6 +890,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [International Social Survey Program ISSP](http://www.issp.org)
 * [International Studies Compendium Project](http://www.isacompendium.com/public/)
 * [James McGuire Cross National Data](http://jmcguire.faculty.wesleyan.edu/welcome/cross-national-data/)
+* [Life Path Numbers in Poland 1950-2024](https://drogowskazduszy.pl/dane/drogi-zycia-w-polsce) - Numerology Life Path (1-9, 11, 22, 33, 44) and karmic-debt counts for all 27,394 calendar dates 1950-2024, weighted by annual live births in Poland (Statistics Poland/GUS, 40.0M births). 1,350 rows, CSV, CC BY 4.0, Zenodo DOI 10.5281/zenodo.24553228, mirrored on Kaggle, Hugging Face and GitHub. Date arithmetic only, no personal data.
 * [MIT Reality Mining Dataset](http://realitycommons.media.mit.edu/realitymining.html)
 * [MacroData Guide by Norsk samfunnsvitenskapelig datatjeneste](http://nsd.uib.no)
 * [Microsoft Academic Knowledge Graph - The Microsoft Academic Knowledge](http://ma-graph.org)
