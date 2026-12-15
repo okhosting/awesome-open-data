@@ -632,6 +632,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [ClueWeb09 FACC](http://lemurproject.org/clueweb09/FACC1/)
 * [ClueWeb12 FACC](http://lemurproject.org/clueweb12/FACC1/)
 * [DBpedia - 4.58M things with 583M facts](http://wiki.dbpedia.org/Datasets)
+* [ENABLE2K Word Chain & Doublets Lexicon (79,648 Words)](https://github.com/soler-yang/enable2k-word-chain-graph) - CC0 prefix-encoded 4-to-8-letter English word-graph dataset, BFS/Shiritori analyzer, and classroom worksheet CLI powering [Word Ladder Game](https://getwordladder.com/).
 * [Flickr Personal Taxonomies](http://www.isi.edu/~lerman/downloads/flickr/flickr_taxonomies.html)
 * [Freebase of people, places, and things](http://www.freebase.com/)
 * [Google Books Ngrams (2.2TB)](https://aws.amazon.com/datasets/google-books-ngrams/)
