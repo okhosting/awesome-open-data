@@ -929,6 +929,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [AI Tools Graveyard](https://github.com/Daniyal-Khatri/ai-tools-graveyard) - A hand-verified list of 55 dead AI tools with death dates, causes, sources and an open dataset ($4.24B in funding buried).
 * [PlainError Error Codes Dataset](https://github.com/bayardo-ship-it/error-codes) - 58 published error guides from PlainError: Windows blue-screen stop codes (with hex), Windows Update codes, Windows Event Viewer IDs (with source and log), other Windows/PC, PC game and coding errors, each with a plain-English meaning, likely causes and a link to the full guide. CSV + JSON, CC BY 4.0.
 * [Coding agent CLI downloads and releases on npm, monthly](https://caprock.dev/agent-cli-downloads/?ref=ds-list) - Monthly npm downloads and published versions of seven coding agents' command-line packages from 2025-02 on, one row per package and month, each with the public npm query it was read from. CSV.
+* [GMV E-Commerce AI Open Datasets](https://gmv.dev/reports) - Three structured JSON + CSV benchmark datasets covering 489 active e-commerce AI tools, SaaS pricing medians, 53 MCP servers, 61 Agent Skills, and a 58-column Shopify/WooCommerce/Amazon/BigCommerce/TikTok Shop ecosystem matrix. SHA-256 checksums, `METHOD.md`, and `CITATION.cff` on [GitHub](https://github.com/gmvdotdev/ecommerce-ai-open-data). CC BY 4.0.
 
 ### Sports
 * [American Ninja Warrior Obstacles - Contains every obstacle in the history](https://data.world/ninja/anw-obstacle-history)
