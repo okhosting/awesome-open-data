@@ -115,7 +115,6 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [MIRAGE-2019 - MIRAGE-2019 is a human-generated dataset for mobile traffic](http://traffic.comics.unina.it/mirage/)
 * [OONI: Open Observatory of Network Interference - Internet censorship data](https://ooni.torproject.org/data/)
 * [Open Mobile Data by MobiPerf](https://console.developers.google.com/storage/openmobiledata_public/)
-* [The Peer-to-Peer Trace Archive - Real-world measurements play a key role](http://p2pta.ewi.tudelft.nl/)
 * [Rapid7 Sonar Internet Scans](https://sonar.labs.rapid7.com/)
 * [UCSD Network Telescope, IPv4 /8 net](http://www.caida.org/projects/network_telescope/)
 * [Open-source datasets behind the graphics, interactives, and analyses at Google Trends](https://github.com/GoogleTrends/data)
@@ -174,12 +173,10 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Bangkok Housing Pipeline and Planning Registers - 8 CC BY 4.0 tables on residential construction underway in the Bangkok Metropolitan Region, compiled from the public listings of Thailand's nine largest listed developers and re-checked every two days, plus joins to the city plan (floor area ratio per zone), the national EIA register (approved filings not yet started), the city's monitored flood points and OpenStreetMap amenities. CSV and JSON with a column dictionary, no sign-up. Thailand has no public transaction registry, so these are published asking prices, not sales](https://baanscope.com/data)
 * [CoworkingView Coworking Price Index - median monthly asking price per desk for coworking spaces and private offices in 62 cities across Europe and the Gulf, with the per-type medians, the sample size and an explicit low-confidence flag on every row, built only from the rates operators publish themselves, CC BY 4.0 as CSV and JSON through a keyless API](https://coworkingview.com/en/tools/price-index)
 * [Resale IQ Secondhand Price Index](https://resaleiq.dev/data/secondhand-price-index) - monthly median asking prices and observed departures (a proxy for demand, not confirmed sales) for tracked fashion brands and categories on Vinted in France, Germany, Spain, Italy and Portugal, with sample size per cell (minimum 30). Aggregates only, CSV on GitHub, CC BY 4.0.
-* [EconData from UMD](http://inforumweb.umd.edu/econdata/econdata.html)
 * [Economic Freedom of the World Data](http://www.freetheworld.com/datasets_efw.html)
 * [GPU Cloud Prices](https://huggingface.co/datasets/ComputeTicks/gpu-cloud-prices) - Daily snapshots of public GPU cloud list prices (on-demand and spot) from providers' public price APIs, about 4,000 offers a day with hourly and per-GPU-hour price, region and currency; every row carries its source URL and collection time. Parquet and CSV, CC BY 4.0, no sign-up.
 * [Hong Kong Corporate & Statutory Compliance Open Datasets (86hc.com)](https://www.86hc.com/en/) - Daily-updated Hong Kong Companies Registry (Cap. 622) & Business Registration (BRN, Cap. 310) search over 3.94M+ entities, 67-year incorporation cohorts (1960–2026), commercial building corporate density rankings, 32 statutory regulatory licensing registries ([/tc/regulator](https://www.86hc.com/tc/regulator)), and [CC-BY 4.0 CSV/JSON datasets](https://github.com/86hc-compliance/hk-statutory-compliance-datasets).
 * [Historical MacroEconomic Statistics](http://www.historicalstatistics.org/)
-* [INFORUM - Interindustry Forecasting at the University of Maryland](http://inforumweb.umd.edu/)
 * [International Trade Statistics](http://www.econostatistics.co.za/)
 * [Invokely](https://invokely.ai/docs) - MCP server for harmonized official statistics across U.S. states and counties, EU countries and regions, Spain down to municipalities, and every country plus the world via the World Bank. Figures include their period and source citation. The no-card Free plan includes 500 MCP calls/month. REST data endpoints require Builder, Pro or prepaid credits; the REST catalog and CSV export endpoints are available on every plan with an API key. Full series history and CSV, Excel and chart exports are available on all plans; reuse terms vary by publisher.
 * [Internet Product Code Database](http://www.upcdatabase.com/)
@@ -566,7 +563,6 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Caltech Pedestrian Detection Benchmark](http://www.vision.caltech.edu/Image_Datasets/CaltechPedestrians/)
 * [Chars74K dataset - Character Recognition in Natural Images (both English](http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/)
 * [Danbooru Tagged Anime Illustration Dataset - A large-scale anime image](https://www.gwern.net/Danbooru)
-* [DukeMTMC Data Set - DukeMTMC aims to accelerate advances in multi-target](http://vision.cs.duke.edu/DukeMTMC/)
 * [Face Recognition Benchmark](http://www.face-rec.org/databases/)
 * [Flickr: 32 Class Brand Logos](http://www.multimedia-computing.de/flickrlogos/)
 * [GDXray - X-ray images for X-ray testing and Computer Vision](http://dmery.ing.puc.cl/index.php/material/gdxray/)
@@ -662,11 +658,11 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Hansards text chunks of Canadian Parliament](http://www.isi.edu/natural-language/download/hansard/)
 * [Job-Hunting Interview Corpus (Japanese)](https://part676392.github.io/dsh-money-engine/?src=pr57) - 1,779 interview questions and 56 ordered selection flows across 472 companies, from 600 public Japanese career-interview write-ups; JSON/CSV with per-row source URLs; CC BY 4.0 on derived tables only
 * [LJ Speech - Speech dataset consisting of 13,100 short audio clips of a](https://keithito.com/LJ-Speech-Dataset)
-* [M-AILabs Speech - The M-AILABS Speech Dataset is the first large dataset](http://www.m-ailabs.bayern/en/the-mailabs-speech-dataset/)
+* [M-AILabs Speech - The M-AILABS Speech Dataset is the first large dataset](https://github.com/i-celeste-aurora/m-ailabs-dataset)
 * [Microsoft MAchine Reading COmprehension Dataset (or MS MARCO)](http://www.msmarco.org/dataset.aspx)
 * [Machine Comprehension Test (MCTest) of text from Microsoft Research](http://mattr1.github.io/mctest/)
 * [Machine Translation of European languages](http://statmt.org/wmt11/translation-task.html#download)
-* [Making Sense of Microposts 2013 - Concept Extraction](http://oak.dcs.shef.ac.uk/msm2013/challenge.html)
+* [Making Sense of Microposts 2013 - Concept Extraction](https://ceur-ws.org/Vol-1019/)
 * [Making Sense of Microposts 2016 - Named Entity rEcognition and Linking](http://microposts2016.seas.upenn.edu/challenge.html)
 * [Multi-Domain Sentiment Dataset (version 2.0)](http://www.cs.jhu.edu/~mdredze/datasets/sentiment/)
 * [Noisy speech database for training speech enhancement algorithms and TTS](https://datashare.is.ed.ac.uk/handle/10283/2791)
@@ -689,7 +685,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 ### Neuroscience
 * [Allen Institute Datasets](http://www.brain-map.org/)
 * [Brain Catalogue](http://braincatalogue.org/)
-* [Brainomics](http://brainomics.cea.fr/localizer)
+* [Brainomics/Localizer](https://osf.io/vhtf6/)
 * [CodeNeuro Datasets](http://datasets.codeneuro.org/)
 * [Collaborative Research in Computational Neuroscience (CRCNS)](http://crcns.org/data-sets)
 * [FCP-INDI](http://fcon_1000.projects.nitrc.org/index.html)
