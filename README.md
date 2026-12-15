@@ -768,6 +768,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Amazon](http://aws.amazon.com/datasets/)
 * [Archive.org Datasets](https://archive.org/details/datasets)
 * [Archive-it from Internet Archive](https://www.archive-it.org/explore?show=Collections)
+* [Chinese Calendar & Culture Open Data](https://chinesefortunetools.com/data/) – Gregorian–lunar calendar records for 1901–2100, with solar terms and festival dates in CSV, JSON, and SQLite.
 * [CMU JASA data archive](http://lib.stat.cmu.edu/jasadata/)
 * [CMU StatLab collections](http://lib.stat.cmu.edu/datasets/)
 * [Data.World](https://data.world)
