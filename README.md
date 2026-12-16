@@ -468,7 +468,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [The World Bank](https://openknowledge.worldbank.org/handle/10986/2124)
 * [Toronto, ON, Canada](https://open.toronto.ca/)
 * [Tunisia](http://www.data.gov.tn/)
-* [Uniter Arab Emirates](https://data.bayanat.ae/en_GB/dataset)
+* [United Arab Emirates](https://bayanat.ae/)
 * [U.K. Government Data](https://data.gov.uk)
 * [U.S. American Community Survey](https://www.census.gov/programs-surveys/acs/)
 * [U.S. CDC Public Health datasets](https://www.cdc.gov/nchs/data_access/ftp_data.htm)
