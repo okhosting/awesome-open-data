@@ -668,6 +668,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Hansards text chunks of Canadian Parliament](http://www.isi.edu/natural-language/download/hansard/)
 * [Job-Hunting Interview Corpus (Japanese)](https://part676392.github.io/dsh-money-engine/?src=pr57) - 1,779 interview questions and 56 ordered selection flows across 472 companies, from 600 public Japanese career-interview write-ups; JSON/CSV with per-row source URLs; CC BY 4.0 on derived tables only
 * [LJ Speech - Speech dataset consisting of 13,100 short audio clips of a](https://keithito.com/LJ-Speech-Dataset)
+* [Library of Alexandria Catalogue](https://doi.org/10.5281/zenodo.25072894) - Open catalogue of 3,739 classic-literature editions in modern translation across 25 languages, with title, author, language and reading-page link for each edition, as CSV and JSON (CC BY 4.0).
 * [M-AILabs Speech - The M-AILABS Speech Dataset is the first large dataset](https://github.com/i-celeste-aurora/m-ailabs-dataset)
 * [Microsoft MAchine Reading COmprehension Dataset (or MS MARCO)](http://www.msmarco.org/dataset.aspx)
 * [Machine Comprehension Test (MCTest) of text from Microsoft Research](http://mattr1.github.io/mctest/)
