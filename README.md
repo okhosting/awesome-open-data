@@ -160,6 +160,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Geopedia](http://portal.geopedia.world/data)
 * [OpenWaterAtlas Spot–Climate–Species–Routes Dataset](https://doi.org/10.5281/zenodo.20668393) - 2,928 dive/surf/kite/freedive spots joined to 5-year daily climate aggregates, 112,548 OBIS + GBIF marine species occurrences, NOAA Coral Reef Watch coral-bleaching (Degree Heating Weeks) status, and the OpenFlights direct-route graph. CC-BY 4.0; Zenodo DOI, mirrored on Kaggle and Hugging Face.
 * [Lake Level - MCP server for live US lake and reservoir levels (USGS, USACE, CDEC, Reclamation, TWDB)](https://github.com/theluckystrike/lake-level-mcp) - 44 lakes in 12 states; current elevation, change over 24 hours, 7 days and 30 days, feet below full pool, and history up to 365 days. No API key; every result cites the source gauge URL.
+* [Maaspeil NL](https://maaspeil.clardale.com/open-data) - Water level (m NAP) and discharge (m3/s) of the river Maas at 9 measuring points in the Netherlands, from Eijsden to Lith, updated every ten minutes from Rijkswaterstaat open data; CSV and JSON, CC BY 4.0.
 
 ### Economics
 * [Cloud GPU Price History](https://github.com/apidly-ltd/apidly-gpu-price-history) - Daily lowest hourly rental price in US dollars for each cloud GPU family (single-GPU servers), with the number of offers behind each price, from 2026-11-21. One CSV, refreshed daily, CC BY 4.0.
