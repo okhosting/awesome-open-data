@@ -28,7 +28,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Global Biotic Interactions (GloBI)](https://github.com/jhpoelen/eol-globi-data/wiki#accessing-species-interaction-data)
 * [Harvard Medical School (HMS) LINCS Project](http://lincs.hms.harvard.edu)
 * [Human Genome Diversity Project](http://www.hagsc.org/hgdp/files.html)
-* [Human Microbiome Project (HMP)](http://www.hmpdacc.org/reference_genomes/reference_genomes.php)
+* [Human Microbiome Project (HMP)](https://registry.opendata.aws/human-microbiome-project/)
 * [ICOS PSP Benchmark](http://ico2s.org/datasets/psp_benchmark.html)
 * [International HapMap Project](http://hapmap.ncbi.nlm.nih.gov/downloads/index.html.en)
 * [Journal of Cell Biology DataViewer data, now in BioStudies](https://www.ebi.ac.uk/biostudies/JCB/studies)
@@ -103,7 +103,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [WSU Graph Database](http://www.eecs.wsu.edu/mgd/gdb.html)
 
 ### Computer networks
-* [3.5B Web Pages from CommonCrawl 2012](http://www.bigdatanews.com/profiles/blogs/big-data-set-3-5-billion-web-pages-made-available-for-all-of-us)
+* [3.5B Web Pages from CommonCrawl 2012](http://webdatacommons.org/hyperlinkgraph/)
 * [53.5B Web clicks of 100K users in Indiana Univ.](http://cnets.indiana.edu/groups/nan/webtraffic/click-dataset/)
 * [CAIDA Internet Datasets](http://www.caida.org/data/overview/)
 * [CRAWDAD Wireless datasets from Dartmouth Univ.](https://crawdad.cs.dartmouth.edu/)
@@ -263,9 +263,9 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [REDD](http://redd.csail.mit.edu/)
 * [Smart Meter Data Portal](https://smda.github.io/smart-meter-data-portal)
 * [Tracebase](https://github.com/areinhardt/tracebase)
-* [Ukraine Energy Centre Datasets](https://ukrstat.org/en/operativ/menu/menu_e/energ.htm)
+* [Ukraine Energy Centre Datasets](https://stat.gov.ua/en/topics/energy)
 * [UK-DALE - UK Domestic Appliance-Level Electricity](https://jack-kelly.com/data)
-* [WHITED](http://nilmworkshop.org/2016/proceedings/Poster_ID18.pdf)
+* [WHITED](https://www.cs.cit.tum.de/dis/resources/whited/)
 * [iAWE](http://iawe.github.io/)
 * [NOPIMS – Open petroleum geoscience data from Western Australia made available by the Australian Government](https://nopims.dmp.wa.gov.au/nopims/)
 * [UK National Data Repository – Open petroleum geoscience data from the UK Government (free registration required)](https://ndr.nstauthority.co.uk/)
@@ -526,7 +526,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Medicare Provider Data Catalog (formerly data.medicare.gov)](https://data.cms.gov/provider-data/)
 * [Medicare Data File](http://go.cms.gov/19xxPN4)
 * [Number of Ebola Cases and Deaths in Affected Countries (2014)](https://data.humdata.org/dataset/ebola-cases-2014)
-* [Open-ODS (structure of the UK NHS)](http://www.openods.co.uk)
+* [NHS Organisation Data Service (structure of the UK NHS)](https://www.odsdatasearchandexport.nhs.uk/)
 * [OpenPaymentsData, Healthcare financial relationship data](https://openpaymentsdata.cms.gov)
 * [Romanian Medical Waste Procurement Dataset](https://github.com/licitatiimedicale/data) - 487+ contract award notices for hazardous medical waste services (CPV 9052*) in Romania, 2019-2026. CC BY 4.0.
 * [PhysioBank Databases - A large and growing archive of physiological data.](https://www.physionet.org/physiobank/database/)
@@ -594,7 +594,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [The Action Similarity Labeling (ASLAN) Challenge](http://www.openu.ac.il/home/hassner/data/ASLAN/ASLAN.html)
 * [The Oxford-IIIT Pet Dataset](http://www.robots.ox.ac.uk/~vgg/data/pets/)
 * [Violent-Flows - Crowd Violence / Non-violence Database and benchmark](http://www.openu.ac.il/home/hassner/data/violentflows/)
-* [Visual genome](http://visualgenome.org/api/v0/api_home.html)
+* [Visual genome](https://homes.cs.washington.edu/~ranjay/visualgenome/api.html)
 * [YouTube Faces Database](http://www.cs.tau.ac.il/~wolf/ytfaces/)
 * [Open Images Dataset - a dataset of ~9 million URLs to images that have been annotated with labels spanning over 6000 categories](https://github.com/cvdfoundation/open-images-dataset)
 * [ocr-open-dataset - list all open dataset about ocr](https://github.com/xylcbd/ocr-open-dataset)
@@ -633,7 +633,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [MovieLens Data Sets](http://grouplens.org/datasets/movielens/)
 * [New Yorker caption contest ratings](https://github.com/nextml/caption-contest-data)
 * [RDataMining - "R and Data Mining" ebook data](http://www.rdatamining.com/data)
-* [Registered Meteorites on Earth](http://publichealthintelligence.org/content/registered-meteorites-has-impacted-earth-visualized)
+* [Registered Meteorites on Earth](https://data.nasa.gov/dataset/meteorite-landings)
 * [Restaurants Health Score Data in San Francisco](https://data.sfgov.org/Health-and-Social-Services/Restaurant-Scores-LIVES-Standard/pyih-qa8i?row_index=0)
 * [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/)
 * [Yahoo! Ratings and Classification Data](http://webscope.sandbox.yahoo.com/catalog.php?datatype=r)
@@ -655,7 +655,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 ### Natural language
 * [Automatic Keyphrase Extraction](https://github.com/snkim/AutomaticKeyphraseExtraction/)
 * [The Big Bad NLP Database](https://quantumstat.com/dataset/dataset.html)
-* [Blizzard Challenge Speech - The speech + text data comes from](https://www.synsig.org/index.php/Blizzard_Challenge_2018)
+* [Blizzard Challenge Speech - The speech + text data comes from](https://www.cstr.ed.ac.uk/projects/blizzard/)
 * [Blogger Corpus](http://u.cs.biu.ac.il/~koppel/BlogCorpus.htm)
 * [CLiPS Stylometry Investigation Corpus](http://www.clips.uantwerpen.be/datasets/csi-corpus)
 * [ClueWeb09 FACC](http://lemurproject.org/clueweb09/FACC1/)
@@ -786,7 +786,6 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Enigma Public](https://public.enigma.com/)
 * [Google](http://www.google.com/publicdata/directory)
 * [Grand Comics Database - The Grand Comics Database (GCD) is a nonprofit,](https://www.comics.org)
-* [Infochimps](http://www.infochimps.com/)
 * [KDNuggets Data Collections](http://www.kdnuggets.com/datasets/index.html)
 * [Microsoft Azure Data Market Free DataSets](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?source=datamarket&filters=pricing-free&page=1)
 * [Microsoft Data Science for Research](http://aka.ms/Data-Science)
@@ -931,7 +930,6 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 
 ### Software
 * [FLOSSmole data about free, libre, and open source software development](http://flossdata.syr.edu/data/)
-* [GHTorrent - Scalable, queriable, offline mirror of data offered through](https://ghtorrent.org/)
 * [Libraries.io Open Source Repository and Dependency Metadata](https://doi.org/10.5281/zenodo.1068916)
 * [Public Git Archive - a Big Code dataset for all – dataset of 182,014 top-](https://github.com/src-d/datasets/tree/master/PublicGitArchive)
 * [Code duplicates - 2k Java file and 600 Java function pairs labeled as](https://github.com/src-d/datasets/tree/master/Duplicates)
@@ -952,7 +950,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [BJJGraph - Brazilian jiu-jitsu as a directed state machine: 133 positions and 1,315 techniques with authored gi and no-gi attempt and outcome probabilities on every edge, one JSON file](https://github.com/diogoseca/bjjgraph)
 * [Cricsheet Matches (cricket)](http://cricsheet.org/)
 * [depot.fitness Strength Programs - 101 written-out strength-training programs (5/3/1, 5x5, push/pull/legs and more) as data: sets, reps, rest, length, training days and progression rules, plus 484 exercises; CSV, CC BY 4.0](https://github.com/AlonDrilich/depot-strength-programs)
-* [Ergast Formula 1, from 1950 up to date (API)](http://ergast.com/mrd/db)
+* [Jolpica F1, successor to Ergast, from 1950 up to date (API)](https://github.com/jolpica/jolpica-f1)
 * [Football/Soccer resources (data and APIs)](http://www.jokecamp.com/blog/guide-to-football-and-soccer-data-and-apis/)
 * [Lahman's Baseball Database](http://www.seanlahman.com/baseball-archive/statistics/)
 * [MeetAndPlay - Canchas de México](https://github.com/idimetrix/canchas-mexico) - Open dataset (ODbL, CSV and GeoJSON, DOI 10.5281/zenodo.23986488) of 1,052 padel, tennis and pickleball places in Mexico from OpenStreetMap
@@ -981,7 +979,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Headway](https://headway.shivrajsinh.in) - Open public transit schedules, stop departure boards and vehicle frequency analytics for Australia and Phoenix built on official open GTFS data feeds.
 * [Stopwatch](https://transit.shivrajsinh.in) - Open public transportation timetables and stop-level departures covering 120+ transit networks across 6 countries, generated from open GTFS datasets.
 * [Mubboo Airport-to-City-Centre Access Index 2026](https://mubboo.flights/research/airport-city-access-index) - CC BY 4.0 CSV snapshot of public-transport times, fares and taxi information for 60 cities in 39 countries, with a data dictionary and value-level source register. Official published figures collected 26-27 September 2026; times are scheduled or stated, not measured journeys.
-* [Airlines OD Data 1987-2008](http://stat-computing.org/dataexpo/2009/the-data.html)
+* [Airlines OD Data 1987-2008](https://community.amstat.org/jointscsg-section/dataexpo/dataexpo2009)
 * [DJI Drone Specs and Used Listed Price Index](https://reboot-hub.com/pages/reboot-hub-data) - Open Q3 2026 model-level price ranges with downloadable CSV/JSON data, schemas, a reproducible notebook, and CC BY 4.0 licensing.
 * [US Vehicle Reliability - NHTSA owner complaints & recalls, MY 2005-2026 (CC BY 4.0)](https://huggingface.co/ProblemsByVin)
 * [ANKUSI Wheel Fitment Dataset](https://github.com/david025445/ankusi-wheel-fitment-data) - Factory wheel bolt pattern, centre bore, lug count and OE wheel size for 7,603 vehicle variants across 130 makes, model years 1940-2027. CSV + JSON, CC BY 4.0.
