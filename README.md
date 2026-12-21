@@ -80,6 +80,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [WorldClim - Global Climate Data](http://www.worldclim.org)
 * [US County AirData 5-Year Emission Trends - facility-reported air emission change for 994 US counties (EPA AirData 2020-2024, CC BY 4.0)](https://doi.org/10.5281/zenodo.20382474)
 * [SOMA AI Emission Factors (SAEF) v3.2.0](https://doi.org/10.5281/zenodo.24460344) - Estimated carbon and water emission factors for AI inference by model size class and region: 210 countries and economies, 27 US eGRID subregions and 143 AWS, Azure and Google Cloud regions, with per-row sources and uncertainty terms. CSV, CC BY 4.0, method published in Sustainable Production and Consumption 70 (2026) 320-347. Estimates, not measurements; later releases are non-commercial.
+* [Barometric Pressure Volatility Dataset](https://github.com/StoicEnso/barometric-pressure-volatility-dataset) - 15-city barometric pressure drop velocity, 6-hourly MSL timeline, and ISA baseline CSV dataset with methodology and source provenance (CC BY 4.0).
 
 ### Complex networks
 * [AMiner Citation Network Dataset](http://aminer.org/citation)
@@ -162,6 +163,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [OpenWaterAtlas Spot–Climate–Species–Routes Dataset](https://doi.org/10.5281/zenodo.20668393) - 2,928 dive/surf/kite/freedive spots joined to 5-year daily climate aggregates, 112,548 OBIS + GBIF marine species occurrences, NOAA Coral Reef Watch coral-bleaching (Degree Heating Weeks) status, and the OpenFlights direct-route graph. CC-BY 4.0; Zenodo DOI, mirrored on Kaggle and Hugging Face.
 * [Lake Level - MCP server for live US lake and reservoir levels (USGS, USACE, CDEC, Reclamation, TWDB)](https://github.com/theluckystrike/lake-level-mcp) - 44 lakes in 12 states; current elevation, change over 24 hours, 7 days and 30 days, feet below full pool, and history up to 365 days. No API key; every result cites the source gauge URL.
 * [Maaspeil NL](https://maaspeil.clardale.com/open-data) - Water level (m NAP) and discharge (m3/s) of the river Maas at 9 measuring points in the Netherlands, from Eijsden to Lith, updated every ten minutes from Rijkswaterstaat open data; CSV and JSON, CC BY 4.0.
+* [Solar Cycle 25 Aurora Clear-Sky Dataset](https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset) - Monthly NOAA SWPC Kp and ERA5 cloud-cover clear-sky aurora dataset across 8 Arctic hubs, Jan 2024 to Nov 2026 (CC BY 4.0).
 
 ### Economics
 * [Cloud GPU Price History](https://github.com/apidly-ltd/apidly-gpu-price-history) - Daily lowest hourly rental price in US dollars for each cloud GPU family (single-GPU servers), with the number of offers behind each price, from 2026-11-21. One CSV, refreshed daily, CC BY 4.0.
@@ -517,6 +519,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [UK Visa Sponsors Hiring Now](https://github.com/urbanodx/uk-visa-sponsors-hiring) - Daily-updated open dataset matching the official UK Home Office Register of Licensed Sponsors (workers) against live employer career pages (820+ licensed sponsors with 8,200+ open UK roles), with CSV, JSON, and Markdown tables plus a live searchable directory at https://jobsdato.com/visa-sponsors/uk/hiring. Home Office register fields under Open Government Licence v3.0; tooling MIT.
 * [TossMap US household drop-off data](https://tossmap.com/data/) - Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt
 * [PURSUE UAP Releases Index (The Octopus Files)](https://theoctopusfiles.com/downloads/pursue-releases.csv) - Free CSV index of the Pentagon PURSUE UAP releases 01 to 09, one row per released file (447 rows): release number and date, file ID and name, document date, and the official war.gov link where known. No sign-up.
+* [US Metro Building Permits Open-Data Dataset](https://github.com/StoicEnso/us-metro-building-permits-dataset) - Normalized 18-metro US building permit open-data sample with valuation coverage, category counts, and municipal .gov source URLs (CC BY 4.0).
 
 ### Healthcare
 * [AWS COVID-19 Datasets - We're working with organizations who make](https://dj2taa9i652rf.cloudfront.net/)
@@ -1019,6 +1022,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Rookiefeed New Trucking Authority Stats](https://rookiefeed.com/new-trucking-authority-stats) - CC BY 4.0 counts of US trucking companies newly granted FMCSA operating authority, by state and day, derived from public FMCSA records.
 * [Logistics Reference Data](https://github.com/Omarwarsame20/logistics-reference-data) - CC BY 4.0 CSV and JSON for shipping: inside and outside sizes, door openings and weights of 12 container types, EPAL pallet specs, chargeable weight factors for air, courier, sea and rail, and the Incoterms® 2020 rules at a glance, every figure linked to its source.
 * [SportsDataHQ sports ratings - daily Elo and model ratings as CSV for NBA, WNBA, college basketball, MLB, 17 soccer leagues, ATP and WTA, UFC, cricket and golf, with dated history since collection began; CC BY 4.0](https://github.com/sports-data-hq/sports-ratings)
+* [FMCSA Carrier OOS & Chameleon Dataset](https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset) - 50-state aggregate CSV of US FMCSA motor carrier out-of-service rates and screening flags from 151 deduplicated public snapshots (CC BY 4.0).
 
 ### eSports
 * [OpenDota data dump](https://blog.opendota.com/2017/03/24/datadump2/)
