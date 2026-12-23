@@ -339,6 +339,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Robin Wilson - Free GIS Datasets](http://freegisdata.rtwilson.com)
 * [TIGER/Line - U.S. boundaries and roads](https://www.census.gov/geo/maps-data/data/tiger-line.html)
 * [TZ Timezones shapfiles](http://efele.net/maps/tz/world/)
+* [Historical Civil Time Zones and DST](https://github.com/dudumao6611/overseas-chinese-birth-timezone-data) - 256 historical civil time and daylight saving samples for 14 IANA zones across seven regional groups, with UTC offsets, skipped and repeated local times, and transition timestamps. UTF-8 CSV and JSON, MIT License.
 * [TwoFishes - Foursquare's coarse geocoder](https://github.com/foursquare/twofishes)
 * [World boundaries from  the U.S. Department of State](http://geonode.state.gov/layers/?limit=100&offset=0)
 * [World countries in multiple formats](https://github.com/mledoze/countries)
