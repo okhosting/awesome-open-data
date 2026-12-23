@@ -647,6 +647,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [eBay Online Auctions (2012)](http://www.modelingonlineauctions.com/datasets)
 * [Datasets opened by Lithium Technologies | Klout](https://github.com/klout/opendata)
 * [ByteCosts AI Pricing Index](https://bytecosts.com) - LLM API list prices for 8,600+ models from 326 providers, normalized to USD per 1M tokens, each row with its vendor source URL, verification date and confidence grade; no login.
+* [NeoMundi Runtime Stability Cartography](https://github.com/neomundi-io/ai-behavior-cartography/tree/main/releases/august2026-behavior-cartography/runtime-stability-cartography-12x3x150) - CSV and JSON summaries of 5,400 observations across 12 de-identified AI profiles, with 150 questions repeated in three waves in August 2026.
 
 ### Museums
 * [Canada Science and Technology Museums Corporation's Open Data](http://techno-science.ca/en/data.php)
