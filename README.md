@@ -10,6 +10,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Japan Green Tea Production, Tencha Output, Kyoto Auction Ratios & Powdered Exports (1926–2026)](https://github.com/carrabre/japanese-tea-production-data) - 100 years of official MAFF Crop Statistics (national & prefecture aracha output and tea farmland), 2008–2025 tencha production, 1977–2025 Kyoto auction price ratios, and 2025–2026 monthly powdered exports; CSV/JSON, Frictionless Data manifest, Google Colab notebook, CC BY 4.0 / Japan PDL 1.0, no login.
 * [U.S. Department of Agriculture's PLANTS Database - The Complete PLANTS](http://www.plants.usda.gov/dl_all.html)
 * [Last Frost Date and Hardiness Zone - MCP server for USDA plant hardiness zones by ZIP and frost dates](https://github.com/theluckystrike/last-frost-date-hardiness-zone-mcp) - USDA 2023 hardiness zone by ZIP code, median last spring and first fall frost dates from 30 seasons of Open-Meteo history, frost forecast and planting calendar. No API key; MIT.
+* [Coffee Grinder Specs and Sources](https://github.com/evepupil/coffee-grinder-specs) - Specifications for 217 home coffee grinders across 53 brands (burr diameter, burr geometry, adjustment, weight, dimensions, speed, list price) with 3,374 per-value manufacturer source citations powering [Grinder Wiki](https://grinderwiki.com/data/); CSV and JSON, CC BY 4.0, no login.
 
 ### Biology
 * [1000 Genomes - The 1000 Genomes Project ran between 2008 and 2015,](http://www.1000genomes.org/data)
@@ -80,6 +81,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [WorldClim - Global Climate Data](http://www.worldclim.org)
 * [US County AirData 5-Year Emission Trends - facility-reported air emission change for 994 US counties (EPA AirData 2020-2024, CC BY 4.0)](https://doi.org/10.5281/zenodo.20382474)
 * [SOMA AI Emission Factors (SAEF) v3.2.0](https://doi.org/10.5281/zenodo.24460344) - Estimated carbon and water emission factors for AI inference by model size class and region: 210 countries and economies, 27 US eGRID subregions and 143 AWS, Azure and Google Cloud regions, with per-row sources and uncertainty terms. CSV, CC BY 4.0, method published in Sustainable Production and Consumption 70 (2026) 320-347. Estimates, not measurements; later releases are non-commercial.
+* [Barometric Pressure Volatility Dataset](https://github.com/StoicEnso/barometric-pressure-volatility-dataset) - 15-city barometric pressure drop velocity, 6-hourly MSL timeline, and ISA baseline CSV dataset with methodology and source provenance (CC BY 4.0).
 
 ### Complex networks
 * [AMiner Citation Network Dataset](http://aminer.org/citation)
@@ -162,6 +164,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [OpenWaterAtlas Spot–Climate–Species–Routes Dataset](https://doi.org/10.5281/zenodo.20668393) - 2,928 dive/surf/kite/freedive spots joined to 5-year daily climate aggregates, 112,548 OBIS + GBIF marine species occurrences, NOAA Coral Reef Watch coral-bleaching (Degree Heating Weeks) status, and the OpenFlights direct-route graph. CC-BY 4.0; Zenodo DOI, mirrored on Kaggle and Hugging Face.
 * [Lake Level - MCP server for live US lake and reservoir levels (USGS, USACE, CDEC, Reclamation, TWDB)](https://github.com/theluckystrike/lake-level-mcp) - 44 lakes in 12 states; current elevation, change over 24 hours, 7 days and 30 days, feet below full pool, and history up to 365 days. No API key; every result cites the source gauge URL.
 * [Maaspeil NL](https://maaspeil.clardale.com/open-data) - Water level (m NAP) and discharge (m3/s) of the river Maas at 9 measuring points in the Netherlands, from Eijsden to Lith, updated every ten minutes from Rijkswaterstaat open data; CSV and JSON, CC BY 4.0.
+* [Solar Cycle 25 Aurora Clear-Sky Dataset](https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset) - Monthly NOAA SWPC Kp and ERA5 cloud-cover clear-sky aurora dataset across 8 Arctic hubs, Jan 2024 to Nov 2026 (CC BY 4.0).
 
 ### Economics
 * [Cloud GPU Price History](https://github.com/apidly-ltd/apidly-gpu-price-history) - Daily lowest hourly rental price in US dollars for each cloud GPU family (single-GPU servers), with the number of offers behind each price, from 2026-11-21. One CSV, refreshed daily, CC BY 4.0.
@@ -220,6 +223,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Contractor Website Statistics 2026](https://www.advai.cloud/contractor-website-statistics) - CC BY 4.0 CSV of findings from 2,137 US contractor homepages read in October 2026: tap-to-call, forms, online booking, chat, license numbers, local schema and website platform shares, with sample size and source study per figure.
 * [SaaS Facts](https://saasfacts.org/data/) - CC BY 4.0 dataset of vendor-stated SaaS product facts (pricing, compliance, SSO, MCP) with verbatim quotes and source URLs; 193 products; JSONL/CSV + API.
 * [SaaS Launch Survival & Web Directory Authority Datasets (2026)](https://github.com/best-directories/saas-launch-datasets-2026) - CC-BY-4.0 tabular CSV datasets (20 files, 8,140 rows) covering 1,889 indie SaaS launches (HTTP/DNS mortality forensics, TLD and DR survival), 1,667 web directories with Ahrefs DR3 vs DR4 scores, a 2,801-domain link-health audit, and 16 cloud vs self-hosting TCO scenarios. Companion directory index on [SaaSCity](https://saascity.io/best-saas-directories).
+* [Verified Solo-Buildable Paid Micro-SaaS & Extensions Dataset (2026)](https://github.com/WooodHead/verified-paid-micro-saas-2026) - MIT-licensed CSV/JSON sample (30 verified solo-buildable paid micro-SaaS & browser extension products + zero-dependency Python analyzer) filtered from 31,600+ commercial domains with live pricing page URLs, billing models, build difficulty, and Open PageRank scores; full 500-row interactive explorer at [WindSeed Niche Database](https://windseed.app/niche-database).
 * [Steam Community Market Weekly Asking Prices](https://steamvaults.org/market-report/2026-11-16) - Public CSV for 2,391 items across Counter-Strike 2, Dota 2, Rust, and Team Fortress 2. Compares lowest asking prices in USD and active listing counts at two weekly marks. Each item had at least 50 listings at both marks. The data describe listings and do not measure completed sales.
 * [DACH Tech Hiring Radar](https://signalkin.net/en/radar/2026-12/?utm_source=github&utm_medium=awesome-list&utm_campaign=reach-awesome-open-data) - Monthly aggregated counts of open IT jobs in Germany, Austria and Switzerland (December 2026: 2,214 jobs at 496 companies) by technology and country, with the share published in the last 30 days, the remote share and the seniority mix, read daily from public company career pages on six applicant-tracking systems. Every figure needs at least 30 jobs from at least 5 companies; no company names, no job texts, no personal data. Free CSV download (CC BY 4.0: https://signalkin.net/data/radar-2026-12.csv) and HTML tables, no sign-up; German edition and a method page on the same site.
 * [US Payroll Provider Switching Facts and Prices](https://payrollswitchguide.com/payroll-switching-data/) - Daily readings of what 18 US payroll providers' own public pages state about switch and setup time, offers for new or switching customers, plan prices and leaving terms, plus what IRS, SSA and state agency pages say about switching payroll. Every row carries its source URL and read date; a silent page is recorded as "not stated". Five CSV files (about 1,260 rows), CC BY 4.0, no sign-up. Not a ranking. Maintained by Payroll Switch Guide, whose site carries disclosed referral links to some providers.
@@ -336,6 +340,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Robin Wilson - Free GIS Datasets](http://freegisdata.rtwilson.com)
 * [TIGER/Line - U.S. boundaries and roads](https://www.census.gov/geo/maps-data/data/tiger-line.html)
 * [TZ Timezones shapfiles](http://efele.net/maps/tz/world/)
+* [Historical Civil Time Zones and DST](https://github.com/dudumao6611/overseas-chinese-birth-timezone-data) - 256 historical civil time and daylight saving samples for 14 IANA zones across seven regional groups, with UTC offsets, skipped and repeated local times, and transition timestamps. UTF-8 CSV and JSON, MIT License.
 * [TwoFishes - Foursquare's coarse geocoder](https://github.com/foursquare/twofishes)
 * [World boundaries from  the U.S. Department of State](http://geonode.state.gov/layers/?limit=100&offset=0)
 * [World countries in multiple formats](https://github.com/mledoze/countries)
@@ -348,6 +353,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 ### Government
 * [Global Open Data Index - provides the most comprehensive snapshot available of the state of open government data publication ](https://index.okfn.org/)
 * [Alberta, Province of Canada](http://open.alberta.ca)
+* [Alertadata Public Tenders & Building Permits Open Sample](https://alertadata.com/descargas/muestra-alertadata.csv) - Daily-updated open CSV sample of 364 verified public procurement notices and municipal building permits across 12 countries (Spain, Portugal, US, Canada, and 8 Latin American countries) from 20 official government portals; normalized schema, no empty fields, no personal data, CC0 1.0, no sign-up required. Maintained by [Alertadata](https://alertadata.com).
 * [Antwerp, Belgium](http://opendata.antwerpen.be/datasets)
 * [Argentina (non official)](http://datar.noip.me/)
 * [Datos Argentina - Portal de datos abiertos de la República Argentina.](http://datos.gob.ar/)
@@ -468,6 +474,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Sunshine File Tampa Bay open data](https://sunshinefile.com/data) - Seven aggregate CSVs for Hillsborough and Pinellas County, Florida, rebuilt nightly from public records: ZIP/neighbourhood profiles, sales and permits by year since 2000, NFIP flood-insurance claims by ZIP, evacuation/flood-zone parcel counts, Pinellas 2021 flood-map change, permits by month, restaurant emergency closures; CSV, CC BY 4.0, no login.
 * [Switzerland](http://www.opendata.admin.ch/)
 * [Switzerland - VivaMap quality-of-life scores by canton and agglomeration (CSV, CC BY-SA 4.0)](https://vivamap.ch/en/methodology/)
+* [Switzerland & Europe - ZeroLog Public Records Observatory](https://records.zerolog.ch/) - Normalized Swiss and European public procurement tenders, awards, parliamentary records, and official gazettes aggregated from official public-sector open data sources; free JSON REST API and read-only MCP endpoint, no sign-up.
 * [Taiwan gov](https://data.gov.tw/)
 * [Taiwan - awesome-opendata-taiwan-gov](https://github.com/onlinemad/awesome-opendata-taiwan-gov)
 * [Tel-Aviv Open Data](https://opendata.tel-aviv.gov.il/en/Pages/home.aspx)
@@ -517,6 +524,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [UK Visa Sponsors Hiring Now](https://github.com/urbanodx/uk-visa-sponsors-hiring) - Daily-updated open dataset matching the official UK Home Office Register of Licensed Sponsors (workers) against live employer career pages (820+ licensed sponsors with 8,200+ open UK roles), with CSV, JSON, and Markdown tables plus a live searchable directory at https://jobsdato.com/visa-sponsors/uk/hiring. Home Office register fields under Open Government Licence v3.0; tooling MIT.
 * [TossMap US household drop-off data](https://tossmap.com/data/) - Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt
 * [PURSUE UAP Releases Index (The Octopus Files)](https://theoctopusfiles.com/downloads/pursue-releases.csv) - Free CSV index of the Pentagon PURSUE UAP releases 01 to 09, one row per released file (447 rows): release number and date, file ID and name, document date, and the official war.gov link where known. No sign-up.
+* [US Metro Building Permits Open-Data Dataset](https://github.com/StoicEnso/us-metro-building-permits-dataset) - Normalized 18-metro US building permit open-data sample with valuation coverage, category counts, and municipal .gov source URLs (CC BY 4.0).
 
 ### Healthcare
 * [AWS COVID-19 Datasets - We're working with organizations who make](https://dj2taa9i652rf.cloudfront.net/)
@@ -569,6 +577,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Developer Service Status-Page Incidents, November 2026](https://www.12hpy.com/blog/outages-november-2026) The 118 incidents that 23 developer services (GitHub, Claude, GoDaddy, Supabase, Sentry and others) published on their own Statuspage status pages in November 2026, one row each with service, impact level, start time (UTC), duration, the vendor's title and a link to the incident. CSV download, free to reuse with a link; collected by 12happy, an uptime monitoring service.
 * [Email Authentication Scans, October 2026](https://github.com/Donrulezz/email-auth-scan-2026) Aggregate SPF, DMARC and MTA-STS results for the Tranco top 100,000 domains (25 Oct 2026) and for 6,500 Indian, Indian government and global domains (23 Oct 2026): how many publish each record, how many exceed the SPF limit of 10 DNS lookups, and mail-provider shares. Totals only, no domain is named. JSON, CC BY 4.0, with the scanner code (MIT) and a Zenodo DOI; collected by mailpassed, an email authentication checker.
 * [US Bank Email Readiness Index, 2026-Q4](https://github.com/muhalaa/us-bank-email-readiness-index) MX, SPF and DMARC records (DKIM reported) of the 1,000 largest FDIC-insured US banks, read from public DNS on 4 Nov 2026 and graded A to F, one row per bank with FDIC cert number, domain and each check's result; plus totals by asset band and by state for all 4,136 FDIC-insured banks with a website (read 9 Nov 2026). CSV with a Frictionless datapackage.json, CC BY 4.0, no account required; published by ROI Maximizer, a B2B lead generation agency.
+* [US Business Website Audit, December 2026](https://tryinstantsite.com/data/audit-snapshot.html) A check of 3,000 US business website addresses on December 22, 2026: which builders they use, how many still work, and which block AI crawlers. CSV download, CC BY 4.0; published by InstantSite by Launch Automation, a website builder.
 
 ### Image processing
 * [10k US Adult Faces Database](http://wilmabainbridge.com/facememorability2.html)
@@ -647,6 +656,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [eBay Online Auctions (2012)](http://www.modelingonlineauctions.com/datasets)
 * [Datasets opened by Lithium Technologies | Klout](https://github.com/klout/opendata)
 * [ByteCosts AI Pricing Index](https://bytecosts.com) - LLM API list prices for 8,600+ models from 326 providers, normalized to USD per 1M tokens, each row with its vendor source URL, verification date and confidence grade; no login.
+* [NeoMundi Runtime Stability Cartography](https://github.com/neomundi-io/ai-behavior-cartography/tree/main/releases/august2026-behavior-cartography/runtime-stability-cartography-12x3x150) - CSV and JSON summaries of 5,400 observations across 12 de-identified AI profiles, with 150 questions repeated in three waves in August 2026.
 
 ### Museums
 * [Canada Science and Technology Museums Corporation's Open Data](http://techno-science.ca/en/data.php)
@@ -814,6 +824,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Classic Guitar Pedal Circuits](https://doi.org/10.5281/zenodo.25012608) - Structured JSON and CSV dataset of 72 canonical analog and classic guitar effects pedal circuits (1962-2016) across 11 effect categories and 40 original makers, with circuit-topology summaries, 288 technical traits, baseline reference vintage valuations, `CITATION.cff`, and canonical [PedalSort](https://pedalsort.com/clones) lineage URLs ([GitHub](https://github.com/0xDrummer/classic-pedal-circuits)). CC BY 4.0.
 * [Open Sizing & Carry Benchmarks](https://github.com/yupoocatalog/open-sizing-benchmarks) - Four schema-validated CSV reference datasets (39 rows total, with JSON Schema Draft 2020-12 definitions and a zero-dependency Python validator) covering ISO 9407 Mondopoint-to-EU/UK/US footwear sizing, football boot outsole codes (`FG`/`AG`/`TF`/`IC`/`SG`/`MG`), flat-lay garment measurement benchmarks, and bag interior device-clearance dimensions. Static public reference facts only, no sign-up, CC BY 4.0. Published alongside [open sizing documentation](https://yupoocatalog.github.io/).
 * [Zenless Zone Zero Redemption Codes](https://github.com/ungabunga55/zzz-codes-dataset) - Every redemption code tracked for the game since its 2024 launch, one row per code with rewards, first-seen and expiry dates and server limits. CSV and JSON, CC BY 4.0, refreshed weekly from [zenlesscodes.com](https://zenlesscodes.com/).
+* [NoctHost VPS Benchmark](https://nocthost.com/vps-benchmark) - Downloadable CSV of CPU, memory, and disk measurements for Hetzner and Linode VPS instances, with sysbench and fio test methodology. CC BY 4.0.
 
 ### Search engines and repositories
 * [Shodan - the world's first search engine for Internet-connected devices.](https://www.shodan.io/)
@@ -1019,7 +1030,9 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Fuel Economy and Gas Mileage - MCP server for EPA MPG data](https://github.com/theluckystrike/fuel-economy-gas-mileage-mpg-mcp) - EPA city, highway and combined MPG, MPGe, EV range and annual fuel cost by year, make and model, read at call time from the DOE/EPA fueleconomy.gov web services. No API key; MIT.
 * [Rookiefeed New Trucking Authority Stats](https://rookiefeed.com/new-trucking-authority-stats) - CC BY 4.0 counts of US trucking companies newly granted FMCSA operating authority, by state and day, derived from public FMCSA records.
 * [Logistics Reference Data](https://github.com/Omarwarsame20/logistics-reference-data) - CC BY 4.0 CSV and JSON for shipping: inside and outside sizes, door openings and weights of 12 container types, EPAL pallet specs, chargeable weight factors for air, courier, sea and rail, and the Incoterms® 2020 rules at a glance, every figure linked to its source.
+* [Google Flights Prices](https://github.com/johnisanerd/Apify-Google-Flights-API) - Google Flights search results as JSON for one-way, round-trip or multi-city routes, with flight legs, airlines, timings, prices and price insights (current level and historical range); unofficial, runs on Apify (free plan works)
 * [SportsDataHQ sports ratings - daily Elo and model ratings as CSV for NBA, WNBA, college basketball, MLB, 17 soccer leagues, ATP and WTA, UFC, cricket and golf, with dated history since collection began; CC BY 4.0](https://github.com/sports-data-hq/sports-ratings)
+* [FMCSA Carrier OOS & Chameleon Dataset](https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset) - 50-state aggregate CSV of US FMCSA motor carrier out-of-service rates and screening flags from 151 deduplicated public snapshots (CC BY 4.0).
 
 ### eSports
 * [OpenDota data dump](https://blog.opendota.com/2017/03/24/datadump2/)
