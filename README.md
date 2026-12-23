@@ -469,6 +469,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Sunshine File Tampa Bay open data](https://sunshinefile.com/data) - Seven aggregate CSVs for Hillsborough and Pinellas County, Florida, rebuilt nightly from public records: ZIP/neighbourhood profiles, sales and permits by year since 2000, NFIP flood-insurance claims by ZIP, evacuation/flood-zone parcel counts, Pinellas 2021 flood-map change, permits by month, restaurant emergency closures; CSV, CC BY 4.0, no login.
 * [Switzerland](http://www.opendata.admin.ch/)
 * [Switzerland - VivaMap quality-of-life scores by canton and agglomeration (CSV, CC BY-SA 4.0)](https://vivamap.ch/en/methodology/)
+* [Switzerland & Europe - ZeroLog Public Records Observatory](https://records.zerolog.ch/) - Normalized Swiss and European public procurement tenders, awards, parliamentary records, and official gazettes aggregated from official public-sector open data sources; free JSON REST API and read-only MCP endpoint, no sign-up.
 * [Taiwan gov](https://data.gov.tw/)
 * [Taiwan - awesome-opendata-taiwan-gov](https://github.com/onlinemad/awesome-opendata-taiwan-gov)
 * [Tel-Aviv Open Data](https://opendata.tel-aviv.gov.il/en/Pages/home.aspx)
