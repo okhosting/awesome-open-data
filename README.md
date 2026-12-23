@@ -349,6 +349,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 ### Government
 * [Global Open Data Index - provides the most comprehensive snapshot available of the state of open government data publication ](https://index.okfn.org/)
 * [Alberta, Province of Canada](http://open.alberta.ca)
+* [Alertadata Public Tenders & Building Permits Open Sample](https://alertadata.com/descargas/muestra-alertadata.csv) - Daily-updated open CSV sample of 364 verified public procurement notices and municipal building permits across 12 countries (Spain, Portugal, US, Canada, and 8 Latin American countries) from 20 official government portals; normalized schema, no empty fields, no personal data, CC0 1.0, no sign-up required. Maintained by [Alertadata](https://alertadata.com).
 * [Antwerp, Belgium](http://opendata.antwerpen.be/datasets)
 * [Argentina (non official)](http://datar.noip.me/)
 * [Datos Argentina - Portal de datos abiertos de la República Argentina.](http://datos.gob.ar/)
