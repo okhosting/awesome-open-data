@@ -10,6 +10,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Japan Green Tea Production, Tencha Output, Kyoto Auction Ratios & Powdered Exports (1926–2026)](https://github.com/carrabre/japanese-tea-production-data) - 100 years of official MAFF Crop Statistics (national & prefecture aracha output and tea farmland), 2008–2025 tencha production, 1977–2025 Kyoto auction price ratios, and 2025–2026 monthly powdered exports; CSV/JSON, Frictionless Data manifest, Google Colab notebook, CC BY 4.0 / Japan PDL 1.0, no login.
 * [U.S. Department of Agriculture's PLANTS Database - The Complete PLANTS](http://www.plants.usda.gov/dl_all.html)
 * [Last Frost Date and Hardiness Zone - MCP server for USDA plant hardiness zones by ZIP and frost dates](https://github.com/theluckystrike/last-frost-date-hardiness-zone-mcp) - USDA 2023 hardiness zone by ZIP code, median last spring and first fall frost dates from 30 seasons of Open-Meteo history, frost forecast and planting calendar. No API key; MIT.
+* [Coffee Grinder Specs and Sources](https://github.com/evepupil/coffee-grinder-specs) - Specifications for 217 home coffee grinders across 53 brands (burr diameter, burr geometry, adjustment, weight, dimensions, speed, list price) with 3,374 per-value manufacturer source citations powering [Grinder Wiki](https://grinderwiki.com/data/); CSV and JSON, CC BY 4.0, no login.
 
 ### Biology
 * [1000 Genomes - The 1000 Genomes Project ran between 2008 and 2015,](http://www.1000genomes.org/data)
