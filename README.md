@@ -424,6 +424,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [NYC Open Data](https://opendata.cityofnewyork.us/)
 * [NYC betanyc](http://betanyc.us/)
 * [Netherlands](https://data.overheid.nl/)
+* [Netherlands - Municipality codes 2026 and 2027](https://data.clardale.com/gemeenten-omzetlijst) - Conversion table from the municipalities of 2026 to those of 1 January 2027 (code, name, province, type of change), based on Statistics Netherlands and the Dutch Cadastre; CSV and JSON, CC BY 4.0.
 * [New Zealand Stats](http://www.stats.govt.nz/browse_for_stats.aspx)
 * [New Zealand Data](https://www.data.govt.nz/)
 * [OECD](https://data.oecd.org/)
