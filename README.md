@@ -349,6 +349,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Quantarctica – User-configurable QGIS basemap for Antarctica with high-quality, peer-reviewed, free and open Antarctic scientific data](https://www.npolar.no/quantarctica/)
 * [Awesome Open City Data - A curated list of open data sources to analyze and compare cities in a holistic way à la data science and empower citizens](https://github.com/TStesco/awesome-city-data)
 * [Flood Zone Lookup - MCP server for the FEMA National Flood Hazard Layer](https://github.com/theluckystrike/flood-zone-lookup-fema-flood-map-mcp) - FEMA flood zone, Special Flood Hazard Area status, base flood elevation, FIRM panel and LOMRs for any US address (Census geocoder + NFHL), read at call time. No API key; MIT.
+* [US Multi-County ZCTA5 and County Split Dataset (2024)](https://countymapfinder.com/research/multi-county-zip-codes/) - Crosswalk of all 33,791 US Census 2020 ZCTAs reconciled to 2024 TIGER/Line county boundaries, including Connecticut's 9 Planning Regions. Covers 10,195 multi-county ZIPs, 137 cross-state ZIPs, and 56 state and territory summaries. Five CSV and JSON files with CORS, CC BY 4.0, no login required.
 
 ### Government
 * [Global Open Data Index - provides the most comprehensive snapshot available of the state of open government data publication ](https://index.okfn.org/)
