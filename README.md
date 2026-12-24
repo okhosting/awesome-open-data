@@ -895,6 +895,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [United States Congress Twitter Data - Daily datasets with tweets of 1100+](https://github.com/alexlitel/congresstweets)
 * [Yahoo! Graph and Social Data](http://webscope.sandbox.yahoo.com/catalog.php?datatype=g)
 * [Youtube Video Social Graph in 2007,2008](http://netsg.cs.sfu.ca/youtubedata/)
+* [YouTube Sponsorships](https://github.com/berkay-digital/youtube-sponsorships) - 488,984 paid sponsorships in YouTube videos (December 2026): brand, channel, video, time in the video and how the brand was found. CSV and Parquet, built on SponsorBlock data, CC BY-NC-SA 4.0. Searchable at [whosponsors.org](https://whosponsors.org).
 * [Dataset of top posts from reddit.](https://github.com/umbrae/reddit-top-2.5-million)
 * [fivethirtyeight.com](https://data.fivethirtyeight.com/)
 
