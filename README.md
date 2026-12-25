@@ -914,6 +914,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [German Social Survey](http://www.gesis.org/en/home/)
 * [Global Religious Futures Project](https://www.pewresearch.org/topic/religion/religious-demographics/pew-templeton-global-religious-futures-project/)
 * [Gun Violence Data - A comprehensive, accessible database that contains](https://github.com/jamesqo/gun-violence-data)
+* [How People Talk to ChatGPT](https://github.com/MatthewLeibel/how-people-talk-to-chatgpt) - counts from 3.2 million public ChatGPT chats (WildChat-4.8M, April 2023 to July 2025): how many people say please, thanks or hello, write one single word or chat after midnight, by country, by hour and by quarter, as JSON files with the code that made them; ODC-BY, no login.
 * [Humanitarian Data Exchange](https://data.humdata.org/)
 * [INFORM Index for Risk Management](http://www.inform-index.org/Results/Global)
 * [Institute for Demographic Studies](http://www.ined.fr/en/)
