@@ -529,6 +529,8 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [US Metro Building Permits Open-Data Dataset](https://github.com/StoicEnso/us-metro-building-permits-dataset) - Normalized 18-metro US building permit open-data sample with valuation coverage, category counts, and municipal .gov source URLs (CC BY 4.0).
 * [CJP Archive: India corruption and accountability case files, 2014-2026](https://cjparchive.site/data/) - 299 case files with 2,066 sources (court orders, CAG audits, Parliament answers, news) on alleged corruption, electoral bonds and agency action under one national government; each case labelled by strength of evidence and outcome; CSV and JSON, CC BY 4.0, no login. DOI: [10.5281/zenodo.25566789](https://doi.org/10.5281/zenodo.25566789).
 
+* [StateChecked](https://statechecked.com/) - Public elevator contractor license lists from 13 US state registries, with the source and check date on each listing.
+
 ### Healthcare
 * [AWS COVID-19 Datasets - We're working with organizations who make](https://dj2taa9i652rf.cloudfront.net/)
 * [2019 Novel Coronavirus COVID-19 Data Repository by Johns Hopkins CSSE -](https://github.com/CSSEGISandData/COVID-19)
