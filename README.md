@@ -11,6 +11,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [U.S. Department of Agriculture's PLANTS Database - The Complete PLANTS](http://www.plants.usda.gov/dl_all.html)
 * [Last Frost Date and Hardiness Zone - MCP server for USDA plant hardiness zones by ZIP and frost dates](https://github.com/theluckystrike/last-frost-date-hardiness-zone-mcp) - USDA 2023 hardiness zone by ZIP code, median last spring and first fall frost dates from 30 seasons of Open-Meteo history, frost forecast and planting calendar. No API key; MIT.
 * [Coffee Grinder Specs and Sources](https://github.com/evepupil/coffee-grinder-specs) - Specifications for 217 home coffee grinders across 53 brands (burr diameter, burr geometry, adjustment, weight, dimensions, speed, list price) with 3,374 per-value manufacturer source citations powering [Grinder Wiki](https://grinderwiki.com/data/); CSV and JSON, CC BY 4.0, no login.
+* [ArgenFields Open Data](https://www.argenfields.com/en/datos-abiertos) - Farmland tables for Argentina, Uruguay, Brazil and the United States: soil index, yields and cash rent by US county; deforestation and burned area by district in Argentina; recorded land sales and leases in Uruguay; yields and land values by municipality in Brazil. CSV, with the source and license stated for each table, no login.
 
 ### Biology
 * [1000 Genomes - The 1000 Genomes Project ran between 2008 and 2015,](http://www.1000genomes.org/data)
