@@ -517,6 +517,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [U.S. National Archives and Records Administration](https://www.archives.gov/) The National Archives and Records Administration (NARA) is the nation's record keeper. Of all documents and materials created in the course of business conducted by the United States Federal government, only 1%-3% are so important for legal or historical reasons that they are kept by us forever.
 * [UK 2011 Census Open Atlas Project](https://data.cdrc.ac.uk/product/cdrc-2011-census-open-atlas)
 * [U.S. Patent and Trademark Office (USPTO) Bulk Data Products](https://www.uspto.gov/learning-and-resources/bulk-data-products)
+* [U.S. State and Local Public Bid Benchmarks](https://github.com/deep-velocity/public-bid-benchmarks) - State DOT unit price quartiles, bidder counts and solicitation response times in CSV and JSON, CC BY 4.0.
 * [Uganda Bureau of Statistics](http://www.ubos.org/unda/index.php/catalog)
 * [Ukraine](https://data.gov.ua/)
 * [United Nations](http://data.un.org/)
