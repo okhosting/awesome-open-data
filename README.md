@@ -551,6 +551,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [KG SERVICES Data API](https://api.kjgservices.co.uk) - Live UK and EU public data as normalized JSON with no API key: UK Find a Tender and Contracts Finder notices, EU TED notices, UK Planning Data records, CQC registered care providers and FSA food hygiene ratings. Open-source Python and Node.js clients: https://github.com/kjgservices/uk-public-data-sdk
 * [Tenderline.uk UK Public Procurement Intelligence](https://tenderline.uk/ai-assistant) - Searchable UK public procurement data from Find a Tender and Contracts Finder (notices, lot-level awards, contracting authority and winning supplier profiles, CPV codes) with a hosted read-only OAuth 2.1 MCP server (`https://mcp.tenderline.uk/mcp`; Open tier 25 requests/day, Pro tier 3,000 requests/day).
 * [StateChecked](https://statechecked.com/) - Public elevator contractor license lists from 13 US state registries, with the source and check date on each listing.
+* [Public Data Desk - US Federal Contracts, Grants and Awards Sample](https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/sam-gov-contracts-grants) - Free CSV sample of 30 records from December 31, 2026, combining SAM.gov contract opportunities, Grants.gov funding opportunities, and USAspending awards, with links to the official records.
 
 ### Healthcare
 * [AWS COVID-19 Datasets - We're working with organizations who make](https://dj2taa9i652rf.cloudfront.net/)
