@@ -512,11 +512,13 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [U.S. Federal Government Agencies](http://www.data.gov/metrics)
 * [U.S. Federal Government Data Catalog](http://catalog.data.gov/dataset)
 * [U.S. Food and Drug Administration (FDA)](https://open.fda.gov/index.html)
+* [U.S. Municipal Code Violations and Abatement Windows](https://www.openml.org/d/48778) - Property code violation categories and correction deadlines in New York City and Philadelphia (MuniAlert, CC0 1.0).
 * [U.S. National Center for Education Statistics (NCES)](http://nces.ed.gov/)
 * [U.S. Open Government](http://www.data.gov/open-gov/)
 * [U.S. National Archives and Records Administration](https://www.archives.gov/) The National Archives and Records Administration (NARA) is the nation's record keeper. Of all documents and materials created in the course of business conducted by the United States Federal government, only 1%-3% are so important for legal or historical reasons that they are kept by us forever.
 * [UK 2011 Census Open Atlas Project](https://data.cdrc.ac.uk/product/cdrc-2011-census-open-atlas)
 * [U.S. Patent and Trademark Office (USPTO) Bulk Data Products](https://www.uspto.gov/learning-and-resources/bulk-data-products)
+* [U.S. Tax Deed and Lien Redemption Rules](https://www.openml.org/d/48777) - Tax sale rules and redemption periods for selected U.S. states (DeedLots, CC0 1.0).
 * [Uganda Bureau of Statistics](http://www.ubos.org/unda/index.php/catalog)
 * [Ukraine](https://data.gov.ua/)
 * [United Nations](http://data.un.org/)
