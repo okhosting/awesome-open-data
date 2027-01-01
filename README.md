@@ -686,6 +686,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Datasets opened by Lithium Technologies | Klout](https://github.com/klout/opendata)
 * [ByteCosts AI Pricing Index](https://bytecosts.com) - LLM API list prices for 8,600+ models from 326 providers, normalized to USD per 1M tokens, each row with its vendor source URL, verification date and confidence grade; no login.
 * [NeoMundi Runtime Stability Cartography](https://github.com/neomundi-io/ai-behavior-cartography/tree/main/releases/august2026-behavior-cartography/runtime-stability-cartography-12x3x150) - CSV and JSON summaries of 5,400 observations across 12 de-identified AI profiles, with 150 questions repeated in three waves in August 2026.
+* [Tokino ChatGPT Local Business Counts](https://tokino.ai/study) - Aggregate CSV counts of sampled Google Maps listings named by ChatGPT: 2,373 home-service listings across 10 US cities on November 29, 2026 and [2,335 storefront listings](https://tokino.ai/study/storefront) across the same cities on December 14, 2026, with exact questions and methods, CC BY 4.0.
 
 ### Museums
 * [Canada Science and Technology Museums Corporation's Open Data](http://techno-science.ca/en/data.php)
