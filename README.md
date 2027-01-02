@@ -1005,6 +1005,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Cricsheet Matches (cricket)](http://cricsheet.org/)
 * [depot.fitness Strength Programs - 101 written-out strength-training programs (5/3/1, 5x5, push/pull/legs and more) as data: sets, reps, rest, length, training days and progression rules, plus 484 exercises; CSV, CC BY 4.0](https://github.com/AlonDrilich/depot-strength-programs)
 * [Jolpica F1, successor to Ergast, from 1950 up to date (API)](https://github.com/jolpica/jolpica-f1)
+* [European Football Draws and Home Advantage, 2020–24](https://doi.org/10.5281/zenodo.24287364) - Full-time scores for 7,230 matches in five European leagues, with home win, draw and away win counts and rates for each of the 20 league seasons (CSV, CC0).
 * [Football/Soccer resources (data and APIs)](http://www.jokecamp.com/blog/guide-to-football-and-soccer-data-and-apis/)
 * [Lahman's Baseball Database](https://sabr.org/lahman-database/)
 * [MeetAndPlay - Canchas de México](https://github.com/idimetrix/canchas-mexico) - Open dataset (ODbL, CSV and GeoJSON, DOI 10.5281/zenodo.23986488) of 1,052 padel, tennis and pickleball places in Mexico from OpenStreetMap
