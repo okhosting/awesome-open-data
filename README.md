@@ -1071,6 +1071,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [Google Flights Prices](https://github.com/johnisanerd/Apify-Google-Flights-API) - Google Flights search results as JSON for one-way, round-trip or multi-city routes, with flight legs, airlines, timings, prices and price insights (current level and historical range); unofficial, runs on Apify (free plan works)
 * [SportsDataHQ sports ratings - daily Elo and model ratings as CSV for NBA, WNBA, college basketball, MLB, 17 soccer leagues, ATP and WTA, UFC, cricket and golf, with dated history since collection began; CC BY 4.0](https://github.com/sports-data-hq/sports-ratings)
 * [FMCSA Carrier OOS & Chameleon Dataset](https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset) - 50-state aggregate CSV of US FMCSA motor carrier out-of-service rates and screening flags from 151 deduplicated public snapshots (CC BY 4.0).
+* [Australia EV & Petrol Cost Benchmarks FY2026–27](https://github.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27) - Open 8-state Australian residential electricity and fuel tariff benchmarks (AER DMO/VDO, AIP, ATO PCG 2024/2 5.47c/km) and 25 representative mainstream 2026 EV, PHEV, hybrid, petrol, and diesel vehicle specs from public OEM and Green Vehicle Guide sources. CSV + Frictionless Data Package, CC BY 4.0, with [Zenodo DOI](https://doi.org/10.5281/zenodo.25784334) and [methodology](https://www.carcostiq.com/methodology).
 
 ### eSports
 * [OpenDota data dump](https://blog.opendota.com/2017/03/24/datadump2/)
